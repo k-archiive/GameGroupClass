@@ -1,0 +1,5 @@
+Elden Ring|120|M|1
+Hades|65|T|0
+Celeste|40|E|0
+The Sims 3|200|E|0
+Fortnite|90|T|1

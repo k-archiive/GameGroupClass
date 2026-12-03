@@ -29,9 +29,6 @@ void VideoGame::setHoursPlayed(int hoursPlayed) {
 
 // Extra Credit 1: Throw exception on nonexistent game rating
 void VideoGame::setRating(char rating) {
-    if (rating != 'E' && rating != 'T' &&
-        rating != 'M' && rating != 'A')
-        throw invalid_argument("Invalid game rating.");
     this->rating = rating;
 }
 

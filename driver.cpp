@@ -16,7 +16,7 @@ int main()
     VideoGame game1;
     VideoGame game2("Hades", 65, 'T', false);
     VideoGame game3("Celeste", 40, 'E', false);
-    VideoGame game4("The Sims3", 200, 'E', false);
+    VideoGame game4("The Sims3", 200, 'M', false);
     VideoGame game5("Elden Ring", 120, 'M', true);
 
     game1.printObject();

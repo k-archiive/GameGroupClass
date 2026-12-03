@@ -23,11 +23,9 @@ void VideoGame::setTitle(string title) {
 }
 // Extra Credit 1: Throw exception on invalid negative hours
 void VideoGame::setHoursPlayed(int hoursPlayed) {
-    if (hoursPlayed < 0) throw invalid_argument("Hours played cannot be negative.");
+    if (hoursPlayed < 0) throw invalid_argument(title + ": Hours played cannot be negative.");
     this->hoursPlayed = hoursPlayed;
 }
-
-// Extra Credit 1: Throw exception on nonexistent game rating
 void VideoGame::setRating(char rating) {
     this->rating = rating;
 }

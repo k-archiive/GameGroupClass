@@ -3,20 +3,23 @@
 
 #include <string>
 
-// Class uses string and int; leave bool and char members for teammates
+// Class uses string, int and char; leaving bool member for teammate
 class VideoGame {
 private:
     std::string title;
     int hoursPlayed;
-    // TODO [Teammate 1]: Add bool member | TODO [Teammate 2]: Add char member
+    char rating;
+    // TODO [Teammate 1]: Add bool member
 
 public:
     VideoGame();
-    VideoGame(std::string title, int hoursPlayed); // TODO: Add teammate parameters
+    VideoGame(std::string title, int hoursPlayed, char rating); // TODO: Add teammate parameters
 
     std::string getTitle() const;
     int getHoursPlayed() const;
+    char getRating() const;
     void setTitle(std::string title);
+    void setRating(char rating);
     void setHoursPlayed(int hoursPlayed); // Throws std::invalid_argument if negative
     // TODO [Teammates]: Add getters and setters for bool and char
 

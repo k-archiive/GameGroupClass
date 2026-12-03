@@ -1,6 +1,7 @@
 #include "VideoGame.h"
 #include <iostream>
 #include <stdexcept>
+using namespace std;
 
 // Extra Credit 2: Recursively sum hoursPlayed across an array of VideoGame objects
 int totalHoursRecursive(const VideoGame games[], int size, int index = 0) {
@@ -10,24 +11,25 @@ int totalHoursRecursive(const VideoGame games[], int size, int index = 0) {
 
 int main() {
     try {
-        VideoGame game1("Elden Ring", 120);
-        VideoGame game2("Hades", 65);
-        VideoGame game3("Celeste", 40);
+        VideoGame game1("Elden Ring", 120, 'M');
+        VideoGame game2("Hades", 65, 'T');
+        VideoGame game3("Celeste", 40, 'E');
         // TODO [Teammates]: Update constructors if extra arguments are added
 
         game1.printObject();
         game2.printObject();
         game3.printObject();
 
-        std::cout << "Compare game1 vs game3: " << game1.Compare(game3) << std::endl;
+        cout << "Compare game1 vs game3: " << game1.Compare(game3) << endl;
 
         VideoGame library[3] = {game1, game2, game3};
-        std::cout << "Total Hours (Recursive): " << totalHoursRecursive(library, 3) << std::endl;
-
+        cout << "Total Hours (Recursive): " << totalHoursRecursive(library, 3) << endl;
+        
         // Extra Credit 1 demo: trigger invalid state and catch exception
-        VideoGame badGame("Invalid Game", -5);
-    } catch (const std::exception& e) {
-        std::cout << "Exception caught: " << e.what() << std::endl;
+        VideoGame badGame("Invalid Game", -5, 'K');
+    } 
+    catch (const exception& e) {
+        cout << "Exception caught: " << e.what() << endl;
     }
 
     return 0;

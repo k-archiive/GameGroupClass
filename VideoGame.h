@@ -5,7 +5,7 @@
 using namespace std;
 
 
-// Class uses string, int and char; leaving bool member for teammate
+// Class uses string, int, char and bool
 class VideoGame {
     
     string title;
@@ -15,7 +15,7 @@ class VideoGame {
 
 public:
     VideoGame();
-    VideoGame(string title, int hoursPlayed, char rating, bool multiplayer); // TODO: Add teammate parameters
+    VideoGame(string title, int hoursPlayed, char rating, bool multiplayer);
 
     string getTitle() const;
     int getHoursPlayed() const;

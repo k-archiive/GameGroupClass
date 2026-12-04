@@ -30,7 +30,7 @@ int main()
         VideoGame library[3] = { game1, game2, game3 };
         cout << "Total Hours (Recursive): " << totalHoursRecursive(library, 3) << endl;
 
-        // Extra Credit 1 demo: trigger invalid state and catch exception
+        // Extra Credit 1: trigger invalid state and catch exception
         VideoGame badGame("Clash of Clans", -5, 'K', false);
     }
     catch (const exception& e)

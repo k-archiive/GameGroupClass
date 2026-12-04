@@ -10,13 +10,13 @@ VideoGame::VideoGame(string title, int hoursPlayed, char rating, bool multiplaye
     setHoursPlayed(hoursPlayed);
     setRating(rating);
     setMultiplayer(multiplayer);
-    // TODO [Teammates]: Assign bool and char parameters
 }
 
 string VideoGame::getTitle() const { return title; }
 int VideoGame::getHoursPlayed() const { return hoursPlayed; }
 char VideoGame::getRating() const { return rating; }
 bool VideoGame::getMultiplayer() const {return multiplayer; }
+
 void VideoGame::setTitle(string title) {
     if (title.empty()) throw invalid_argument("Title cannot be empty.");
     this->title = title;
@@ -33,7 +33,6 @@ void VideoGame::setRating(char rating) {
 void VideoGame::setMultiplayer(bool multiplayer) {
     this->multiplayer = multiplayer;
 }
-// TODO [Teammates]: Define getters/setters for bool and char
 
 void VideoGame::printObject() const {
     cout << "Game: " << title << " | Hours: " << hoursPlayed;

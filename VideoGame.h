@@ -23,8 +23,8 @@ public:
     bool getMultiplayer() const;
     void setTitle(string title);
     void setRating(char rating);
-    void setHoursPlayed(int hoursPlayed);
-    void setMultiplayer(bool multiplayer); // Throws std::invalid_argument if negative
+    void setHoursPlayed(int hoursPlayed); // Throws std::invalid_argument if negative
+    void setMultiplayer(bool multiplayer);
 
     void printObject() const;
     int Compare(const VideoGame& VideoGame2) const;

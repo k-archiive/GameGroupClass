@@ -1,5 +1,4 @@
-#ifndef VIDEOGAME_H
-#define VIDEOGAME_H
+#pragma once
 #include <string>
 #include<iostream>
 using namespace std;
@@ -29,5 +28,3 @@ public:
     void printObject() const;
     int Compare(const VideoGame& VideoGame2) const;
 };
-
-#endif
